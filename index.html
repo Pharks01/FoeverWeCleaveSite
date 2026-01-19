@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sodienye Tobin & Ayoade Fakeye — Forever We Cleave</title>
+  <meta name="description" content="Sodienye Tobin & Ayoade Fakeye — Forever We Cleave. Wedding website: events, RSVP, Aso-Ebi, registry, gallery, and countdown." />
+
+  <!--
+    ✅ EDITABLE FOR FUTURE UPDATES
+    1) Search for:  CONFIG — EDIT ME
+    2) Update dates, links, and your photo/video URLs in the CONFIG block.
+    3) Replace placeholder gallery items with your real images/videos.
+  -->
+
+  <style>
+    :root{
+      /* Luxury palette (Royal Purple, Dusty Rose, Gold, Ivory, Rust/Orange accents) */
+      --ink: #121017;
+      --ivory: #FBF6EE;
+      --ivory2:#F4EBDD;
+      --purple:#4B1E6D;     /* royal purple */
+      --purple2:#2C103F;    /* deep purple */
+      --rose:#CFA3A6;       /* dusty rose */
+      --gold:#D5B24C;       /* warm gold */
+      --gold2:#F2E2A5;
+      --rust:#B85A3B;
+      --orange:#D5792A;
+
+      --glass: rgba(251,246,238,.10);
+      --glass2: rgba(251,246,238,.16);
+      --stroke: rgba(213,178,76,.25);
+      --stroke2: rgba(255,255,255,.10);
+
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+
+      --shadow: 0 18px 60px rgba(0,0,0,.35);
+      --shadow2: 0 12px 30px rgba(0,0,0,.25);
+
+      --max: 1200px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color: var(--ivory);
+      background:
+        radial-gradient(1200px 600px at 20% 10%, rgba(213,178,76,.16), transparent 60%),
+        radial-gradient(900px 500px at 80% 20%, rgba(207,163,166,.18), transparent 55%),
+        radial-gradient(800px 500px at 60% 80%, rgba(75,30,109,.25), transparent 60%),
+        linear-gradient(180deg, #07050B 0%, #0B0712 45%, #07050B 100%);
+      overflow-x:hidden;
+    }
+
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+
+    /* Subtle film grain */
+    .grain:before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+      mix-blend-mode:overlay;
+      opacity:.12;
+      z-index:1;
+    }
+
+    /* Top nav */
+    .nav{
+      position:fixed; top:16px; left:50%; transform:translateX(-50%);
+      width:min(var(--max), calc(100% - 28px));
+      z-index:50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: linear-gradient(180deg, rgba(12,9,18,.72), rgba(12,9,18,.45));
+      border:1px solid var(--stroke2);
+      border-radius: 999px;
+      box-shadow: var(--shadow2);
+      display:flex; align-items:center; justify-content:space-between;
+      padding:10px 14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      padding-left:6px;
+      min-width: 220px;
+    }
+    .mark{
+      width:34px; height:34px; border-radius:12px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(242,226,165,.65), transparent 55%),
+        radial-gradient(circle at 70% 60%, rgba(207,163,166,.55), transparent 55%),
+        linear-gradient(145deg, rgba(75,30,109,.8), rgba(44,16,63,.8));
+      border:1px solid rgba(213,178,76,.35);
+      box-shadow: 0 10px 30px rgba(75,30,109,.25);
+    }
+    .brand b{
+      font-weight:700;
+      letter-spacing:.2px;
+      font-size:14px;
+      line-height:1.1;
+      display:block;
+    }
+    .brand span{
+      display:block;
+      font-size:12px;
+      opacity:.78;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+    }
+
+    .navlinks{
+      display:flex; gap:14px; align-items:center;
+      justify-content:center;
+      flex:1;
+      padding:0 10px;
+    }
+    .navlinks a{
+      font-size:13px;
+      opacity:.85;
+      padding:8px 10px;
+      border-radius:999px;
+      transition: all .22s ease;
+      border:1px solid transparent;
+      white-space:nowrap;
+    }
+    .navlinks a:hover{
+      opacity:1;
+      border-color: rgba(213,178,76,.28);
+      background: rgba(251,246,238,.06);
+    }
+
+    .navcta{
+      display:flex; gap:8px; align-items:center;
+      min-width: 220px;
+      justify-content:flex-end;
+      padding-right:6px;
+    }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(251,246,238,.06);
+      font-size:13px;
+      font-weight:600;
+      letter-spacing:.2px;
+      transition: transform .18s ease, background .22s ease, border-color .22s ease, opacity .22s ease;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(251,246,238,.09);
+      border-color: rgba(213,178,76,.32);
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(213,178,76,.92), rgba(213,178,76,.58));
+      color: #120f16;
+      border-color: rgba(213,178,76,.55);
+      box-shadow: 0 14px 45px rgba(213,178,76,.20);
+    }
+    .btn.primary:hover{
+      background: linear-gradient(135deg, rgba(242,226,165,.92), rgba(213,178,76,.62));
+    }
+
+    /* Layout */
+    .wrap{position:relative; z-index:2;}
+    .section{
+      width:100%;
+      padding: 88px 14px;
+    }
+    .container{
+      width:min(var(--max), 100%);
+      margin:0 auto;
+    }
+
+    /* Hero: Netflix trailer vibe */
+    .hero{
+      min-height: 100vh;
+      padding: 96px 14px 50px;
+      display:flex;
+      align-items:flex-end;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero .container{position:relative; z-index:3;}
+    .heroStage{
+      position:absolute; inset:0;
+      z-index:1;
+    }
+    .heroStage .slides{
+      position:absolute; inset:0;
+      overflow:hidden;
+    }
+    .slide{
+      position:absolute; inset:0;
+      background-size: cover;
+      background-position: center;
+      opacity:0;
+      transform: scale(1.04);
+      transition: opacity 1.2s ease, transform 2.4s ease;
+      filter: saturate(1.08) contrast(1.05);
+    }
+    .slide.active{
+      opacity:1;
+      transform: scale(1.00);
+    }
+    /* For video backgrounds (optional) */
+    .slide video{
+      width:100%; height:100%;
+      object-fit: cover;
+      display:block;
+      filter: saturate(1.08) contrast(1.05);
+    }
+
+    /* Cinematic overlays */
+    .heroStage:after{
+      content:"";
+      position:absolute; inset:0;
+      background:
+        radial-gradient(800px 400px at 30% 20%, rgba(213,178,76,.24), transparent 60%),
+        radial-gradient(700px 420px at 80% 30%, rgba(207,163,166,.20), transparent 60%),
+        linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(7,5,11,.55) 55%, rgba(7,5,11,.95) 100%);
+      z-index:2;
+      pointer-events:none;
+    }
+
+    .heroCard{
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: linear-gradient(180deg, rgba(251,246,238,.10), rgba(251,246,238,.05));
+      border:1px solid var(--stroke2);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      font-size:12px;
+      letter-spacing:.28em;
+      text-transform:uppercase;
+      opacity:.85;
+    }
+    .kicker .dot{
+      width:8px; height:8px; border-radius:999px;
+      background: linear-gradient(135deg, var(--gold), var(--rose));
+      box-shadow: 0 0 0 6px rgba(213,178,76,.12);
+    }
+
+    .names{
+      margin: 14px 0 10px;
+      font-size: clamp(34px, 5vw, 64px);
+      line-height: 1.02;
+      font-weight: 800;
+      letter-spacing: .2px;
+      text-shadow: 0 18px 70px rgba(0,0,0,.55);
+    }
+    .names .amp{
+      display:inline-block;
+      margin: 0 10px;
+      font-weight: 700;
+      opacity:.95;
+      background: linear-gradient(135deg, var(--gold2), var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .tagline{
+      font-size: clamp(16px, 2vw, 20px);
+      opacity:.92;
+      margin-bottom: 18px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+
+    .heroMeta{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:14px;
+      margin-top: 14px;
+    }
+    .metaCard{
+      border-radius: var(--radius-lg);
+      border:1px solid rgba(213,178,76,.22);
+      background: rgba(7,5,11,.25);
+      padding: 14px;
+      overflow:hidden;
+    }
+    .metaCard h4{
+      margin:0 0 8px;
+      font-size:12px;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+      opacity:.78;
+    }
+    .metaCard .big{
+      font-size:16px;
+      font-weight:700;
+      line-height:1.25;
+    }
+    .metaCard .sub{
+      font-size:12px;
+      opacity:.78;
+      margin-top:6px;
+    }
+
+    .heroActions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top: 16px;
+    }
+
+    .noteRow{
+      margin-top: 10px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+      opacity:.88;
+      font-size:12px;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 8px 12px;
+      border-radius:999px;
+      background: rgba(251,246,238,.06);
+      border:1px solid rgba(255,255,255,.10);
+    }
+    .pill strong{font-weight:700}
+    .pill .chip{
+      width:8px; height:8px; border-radius:999px;
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(213,178,76,.10);
+    }
+
+    /* Sections */
+    .headerRow{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:16px;
+      margin-bottom: 18px;
+    }
+    .headerRow h2{
+      margin:0;
+      font-size: clamp(24px, 3.2vw, 40px);
+      letter-spacing:.2px;
+    }
+    .headerRow p{
+      margin:0;
+      max-width: 520px;
+      opacity:.78;
+      line-height:1.6;
+    }
+
+    .card{
+      border-radius: var(--radius-xl);
+      border:1px solid var(--stroke2);
+      background: linear-gradient(180deg, rgba(251,246,238,.08), rgba(251,246,238,.04));
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .pad{padding: 18px;}
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    @media (max-width: 920px){
+      .heroMeta{grid-template-columns:1fr}
+      .grid2, .grid3{grid-template-columns:1fr}
+      .brand, .navcta{min-width:auto}
+      .navlinks{display:none}
+    }
+
+    .divider{
+      height:1px;
+      background: linear-gradient(90deg, transparent, rgba(213,178,76,.38), transparent);
+      margin: 12px 0;
+      opacity:.9;
+    }
+
+    /* Love story */
+    .storyBlock h3{
+      margin: 0 0 8px;
+      font-size: 16px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      opacity:.9;
+    }
+    .storyBlock p{
+      margin:0;
+      line-height:1.75;
+      opacity:.84;
+      white-space: pre-wrap;
+    }
+
+    /* Events */
+    .eventTop{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding: 18px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+      background:
+        radial-gradient(600px 250px at 20% 0%, rgba(213,178,76,.16), transparent 60%),
+        radial-gradient(520px 260px at 80% 0%, rgba(207,163,166,.14), transparent 60%),
+        rgba(7,5,11,.25);
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(213,178,76,.28);
+      background: rgba(251,246,238,.06);
+      font-weight:700;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      font-size:12px;
+    }
+    .badge .bDot{
+      width:9px; height:9px; border-radius:999px;
+      background: linear-gradient(135deg, var(--gold), var(--rose));
+      box-shadow: 0 0 0 6px rgba(213,178,76,.10);
+    }
+    .eventBody{
+      padding:18px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 860px){
+      .eventBody{grid-template-columns:1fr}
+    }
+    .list{
+      margin:0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:10px;
+    }
+    .li{
+      padding: 12px 12px;
+      border-radius: var(--radius-md);
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(7,5,11,.22);
+    }
+    .li b{
+      display:block;
+      font-size:12px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      opacity:.75;
+      margin-bottom:6px;
+    }
+    .li span{
+      display:block;
+      font-size:14px;
+      font-weight:650;
+      line-height:1.35;
+    }
+    .mapWrap{
+      border-radius: var(--radius-lg);
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(7,5,11,.22);
+      min-height: 320px;
+    }
+    .mapWrap iframe{width:100%; height:100%; min-height:320px; border:0}
+
+    /* Aso-Ebi + RSVP + Registry tiles */
+    .tiles{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:14px;
+    }
+    @media (max-width: 920px){
+      .tiles{grid-template-columns:1fr}
+    }
+
+    /* Gallery */
+    .galleryHead{
+      display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;
+    }
+    .toggle{
+      display:inline-flex;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:999px;
+      overflow:hidden;
+      background: rgba(251,246,238,.06);
+    }
+    .toggle button{
+      appearance:none;
+      border:0;
+      background: transparent;
+      color: var(--ivory);
+      padding: 10px 14px;
+      font-weight:700;
+      font-size:12px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      cursor:pointer;
+      opacity:.78;
+      transition: opacity .2s ease, background .2s ease;
+    }
+    .toggle button.active{
+      opacity:1;
+      background: rgba(213,178,76,.16);
+    }
+    .galleryGrid{
+      margin-top: 14px;
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:10px;
+    }
+    .gItem{
+      grid-column: span 4;
+      border-radius: 18px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(7,5,11,.22);
+      box-shadow: 0 12px 40px rgba(0,0,0,.22);
+      position:relative;
+      min-height: 170px;
+      cursor:pointer;
+      transition: transform .18s ease, border-color .2s ease;
+    }
+    .gItem:hover{
+      transform: translateY(-2px);
+      border-color: rgba(213,178,76,.30);
+    }
+    .gItem .cap{
+      position:absolute; left:12px; bottom:12px; right:12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.55));
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-weight:800;
+      letter-spacing:.2px;
+      font-size:13px;
+    }
+    .gItem .type{
+      position:absolute; top:10px; left:10px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.30);
+      font-size:11px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      opacity:.9;
+    }
+    .gItem img, .gItem video{width:100%; height:100%; object-fit:cover; display:block}
+    @media (max-width: 980px){ .gItem{grid-column: span 6;} }
+    @media (max-width: 620px){ .gItem{grid-column: span 12;} }
+
+    /* Modal */
+    .modal{
+      position:fixed; inset:0; z-index:100;
+      display:none;
+      align-items:center; justify-content:center;
+      padding: 18px;
+      background: rgba(0,0,0,.65);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .modal.open{display:flex}
+    .modalCard{
+      width:min(980px, 100%);
+      border-radius: var(--radius-xl);
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(12,9,18,.92);
+      box-shadow: var(--shadow);
+      position:relative;
+    }
+    .modalTop{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px;
+      padding: 12px 14px;
+      border-bottom:1px solid rgba(255,255,255,.10);
+      background: rgba(251,246,238,.05);
+    }
+    .modalTitle{
+      font-weight:800;
+      letter-spacing:.2px;
+    }
+    .xbtn{
+      width:40px; height:40px;
+      border-radius: 12px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(251,246,238,.06);
+      color: var(--ivory);
+      cursor:pointer;
+      font-size:18px;
+      display:grid; place-items:center;
+    }
+    .modalBody{
+      background: rgba(0,0,0,.15);
+      min-height: 380px;
+    }
+    .modalBody img, .modalBody video{
+      width:100%; height:min(78vh, 700px);
+      object-fit:contain;
+      background: rgba(0,0,0,.35);
+    }
+
+    /* Countdown */
+    .countWrap{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      margin-top: 12px;
+    }
+    @media (max-width: 900px){ .countWrap{grid-template-columns:1fr} }
+    .countCard{
+      border-radius: var(--radius-xl);
+      border:1px solid rgba(255,255,255,.10);
+      background:
+        radial-gradient(560px 260px at 20% 0%, rgba(213,178,76,.16), transparent 60%),
+        radial-gradient(540px 260px at 80% 0%, rgba(207,163,166,.14), transparent 60%),
+        rgba(7,5,11,.22);
+      padding: 18px;
+      overflow:hidden;
+      position:relative;
+    }
+    .countCard h3{
+      margin:0 0 6px;
+      font-size: 14px;
+      letter-spacing:.22em;
+      text-transform:uppercase;
+      opacity:.88;
+    }
+    .countCard .when{
+      font-weight:800;
+      font-size:16px;
+      margin: 0 0 12px;
+    }
+    .digits{
+      display:flex; gap:10px; flex-wrap:wrap;
+      align-items:flex-end;
+    }
+    .digit{
+      min-width: 92px;
+      border-radius: 18px;
+      padding: 12px 12px 10px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.26);
+      box-shadow: 0 14px 40px rgba(0,0,0,.18);
+    }
+    .digit .num{
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing:.03em;
+      line-height:1;
+      background: linear-gradient(135deg, var(--gold2), var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      display:block;
+      transform: translateZ(0);
+    }
+    .digit .lab{
+      margin-top: 8px;
+      font-size: 11px;
+      letter-spacing:.20em;
+      text-transform:uppercase;
+      opacity:.72;
+    }
+
+    /* Footer note */
+    .closing p{
+      margin:0;
+      line-height:1.8;
+      opacity:.86;
+      white-space: pre-wrap;
+    }
+    .contactRow{
+      margin-top: 14px;
+      display:flex; gap:10px; flex-wrap:wrap;
+    }
+    .mini{
+      font-size: 12px;
+      opacity:.82;
+    }
+
+    /* Reveal */
+    .reveal{opacity:0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease;}
+    .reveal.on{opacity:1; transform: translateY(0);}
+  </style>
+</head>
+
+<body class="grain">
+  <div class="wrap">
+
+    <!-- NAV -->
+    <nav class="nav" aria-label="Primary">
+      <div class="brand">
+        <div class="mark" aria-hidden="true"></div>
+        <div>
+          <b>Sodienye Tobin <span style="opacity:.75;font-weight:700">×</span> Ayoade Fakeye</b>
+          <span>Forever We Cleave</span>
+        </div>
+      </div>
+
+      <div class="navlinks" role="navigation">
+        <a href="#story">Our Love Story</a>
+        <a href="#events">Events</a>
+        <a href="#asoebi">Aso-Ebi</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#registry">Registry</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#countdown">Countdown</a>
+      </div>
+
+      <div class="navcta">
+        <a class="btn" href="#events">Event Details</a>
+        <a class="btn primary" href="#rsvp">RSVP</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="top">
+      <div class="heroStage" aria-hidden="true">
+        <div class="slides" id="heroSlides"></div>
+      </div>
+
+      <div class="container">
+        <div class="heroCard reveal">
+          <div class="kicker"><span class="dot"></span> A celebration of love, faith & forever</div>
+
+          <div class="names">
+            Sodienye Tobin <span class="amp">&</span> Ayoade Fakeye
+          </div>
+
+          <div class="tagline">Forever We Cleave</div>
+
+          <div class="heroMeta">
+            <div class="metaCard">
+              <h4>Traditional Wedding</h4>
+              <div class="big">March 7, 2026 • 1:00 PM WAT</div>
+              <div class="sub">Also shown as 8:00 AM EST</div>
+            </div>
+            <div class="metaCard">
+              <h4>White Wedding</h4>
+              <div class="big">April • TBD</div>
+              <div class="sub">Details will be announced here</div>
+            </div>
+          </div>
+
+          <div class="heroActions" aria-label="Call to action">
+            <a class="btn primary" href="#rsvp">RSVP</a>
+            <a class="btn" href="#asoebi">Aso-Ebi</a>
+            <a class="btn" href="#registry">Registry</a>
+            <a class="btn" href="#events">Event Details</a>
+          </div>
+
+          <div class="noteRow">
+            <div class="pill"><span class="chip"></span> <strong>Dress Code:</strong> Bride — Royal Purple • Groom — Dusty Rose</div>
+            <div class="pill"><strong>Enquiries:</strong> WhatsApp + Email below</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- LOVE STORY -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="headerRow reveal">
+          <div>
+            <h2>Our Love Story</h2>
+            <p>What started as a simple moment in church became a journey we now call forever.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card pad storyBlock reveal">
+            <h3>How we met</h3>
+            <p>We met in church.
+It was only his third time attending when we happened to sit beside each other. At first, it felt like a simple moment, an exchange of glances and a quiet awareness that seemed like nothing more than admiration. Or so we thought. As the week passed, that moment refused to fade, and Sunday could not come fast enough.
+The following week, he walked up to say hello. It was brief, simple, and sincere. That short conversation became a familiar pattern over the next few Sundays, marked by warm smiles, light conversations, and a growing anticipation of seeing each other again. What began as a routine soon became something we both looked forward to, right alongside being in God’s presence.
+After almost two months, we exchanged numbers and started talking once in a while. Those conversations gradually grew deeper and more meaningful. Before we realized it, we were drawn closer to each other, and “once in a while” quietly turned into every day.
+From sitting beside each other in church to sharing conversations, laughter, and dreams, we are here today, grateful that God used a simple meeting to begin a beautiful journey.</p>
+          </div>
+
+          <div class="card pad reveal">
+            <div class="storyBlock">
+              <h3>The proposal</h3>
+              <p>The proposal was thoughtful, intimate, and carefully planned, even if keeping it completely hidden was never going to be easy.
+She has an FBI-level instinct for detecting surprises. Every unusual plan is questioned, every detail examined, and every slight change in routine quickly noticed. So while he planned a quiet outing to a sunflower farm and presented it as a simple day out, her suspicions were already at work.
+She sensed something was coming. The timing felt intentional. The calm felt rehearsed. The little details felt meaningful. She had a feeling, but nothing was certain enough to confirm it. So she went along with the day, curious, observant, and quietly unsure.
+As the sun began to set and golden hour filled the field, the uncertainty came to an end. Lanterns lined the walkway, sunflowers framed the moment, and what had only been a suspicion suddenly became real. In that beautiful setting, he spoke from his heart, sharing his intentions, his gratitude, and his vision for a life together.
+Then he asked the question.
+With joy, clarity, and a full heart, she said yes.
+In the end, her instincts were right, but the moment still found a way to surprise her. What began as a feeling became a memory we will cherish forever, marking the start of a new chapter guided by love, laughter, and God’s hand over our journey.</p>
+
+              <div class="divider"></div>
+
+              <div class="storyBlock">
+                <h3>Proposal slideshow (Canva)</h3>
+                <p class="mini">EDIT ME: Paste your Canva embed link (or replace with a gallery album below).
+Right now this is a beautiful placeholder panel.</p>
+
+                <!-- ✅ CANVA PLACEHOLDER (EDIT ME) -->
+                <!--
+                  Replace the block below with your Canva embed iframe.
+                  Example (paste your actual Canva embed code):
+                  <iframe loading="lazy" style="width:100%;height:420px;border:0" src="YOUR_CANVA_EMBED_URL" allowfullscreen="allowfullscreen"></iframe>
+                -->
+                <div class="mapWrap" style="min-height:420px">
+                  <div style="height:420px;display:grid;place-items:center;padding:18px;text-align:center">
+                    <div>
+                      <div class="badge" style="margin:0 auto 10px;"><span class="bDot"></span> Canva Embed Placeholder</div>
+                      <div style="font-weight:900;font-size:20px;letter-spacing:.2px;margin-bottom:8px">Proposal Photos & Video Slideshow</div>
+                      <div style="opacity:.78;max-width:520px;line-height:1.6">
+                        Add your Canva embed iframe here for a true “Netflix trailer” feel.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="storyBlock">
+                  <h3>Why forever made sense</h3>
+                  <p>Forever made sense because being together felt easy, but never careless. We learned each other’s hearts, respected each other’s dreams, and showed up consistently.
+With time, love deepened into trust, and admiration grew into certainty. We realized that what we shared was not just about how we felt, but about who we were becoming together.
+Forever made sense because we did not just fall in love. We grew in love, with purpose and direction.</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="headerRow reveal">
+          <div>
+            <h2>Wedding Events</h2>
+            <p>Everything you need — clearly laid out, beautifully presented.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <!-- Traditional -->
+          <div class="card reveal">
+            <div class="eventTop">
+              <div class="badge"><span class="bDot"></span> Traditional Wedding</div>
+              <a class="btn" href="#countdown">View Countdown</a>
+            </div>
+
+            <div class="eventBody">
+              <div>
+                <ul class="list">
+                  <li class="li">
+                    <b>Date & Time</b>
+                    <span>March 7, 2026 — 1:00 PM WAT (8:00 AM EST)</span>
+                  </li>
+                  <li class="li">
+                    <b>Venue</b>
+                    <span>Glass House Event Center, #28, Rumuola Stadium Link-Road, Port Harcourt</span>
+                  </li>
+                  <li class="li">
+                    <b>Dress Code</b>
+                    <span>Bride — Royal Purple • Groom — Dusty Rose</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mapWrap" aria-label="Google map embed">
+                <!-- Provided embed -->
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d31804.793795915128!2d6.974752692922751!3d4.838671351762093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x1069cea39f2c48e3%3A0x53562bdd7d8832db!2sPort%20Harcourt%2C%20Nigeria!3m2!1d4.847222599999999!2d6.974603999999999!4m5!1s0x1069cdd94543bc79%3A0xbacb958c24ea34aa!2sR2J6%207M8%20The%20Glass%20House%20Event%20Center%2C%20Link%20Rd%2C%20Rumuola%2C%20Port%20Harcourt%20500102%2C%20Rivers%2C%20Nigeria!3m2!1d4.830650299999999!2d7.011700299999999!5e0!3m2!1sen!2sca!4v1768783123664!5m2!1sen!2sca"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- White -->
+          <div class="card reveal">
+            <div class="eventTop">
+              <div class="badge"><span class="bDot"></span> White Wedding</div>
+              <span class="pill"><span class="chip"></span> April • TBD</span>
+            </div>
+
+            <div class="eventBody">
+              <div>
+                <ul class="list">
+                  <li class="li">
+                    <b>Date & Time</b>
+                    <span>April — TBD</span>
+                  </li>
+                  <li class="li">
+                    <b>Venue</b>
+                    <span>TBD</span>
+                  </li>
+                  <li class="li">
+                    <b>Google Maps</b>
+                    <span>TBD</span>
+                  </li>
+                </ul>
+
+                <div class="divider"></div>
+                <div class="mini" style="opacity:.86">
+                  This section will auto-update once you replace the “TBD” fields in the CONFIG block.
+                </div>
+              </div>
+
+              <div class="mapWrap" style="display:grid;place-items:center;padding:18px;text-align:center">
+                <div>
+                  <div class="badge" style="margin:0 auto 10px;"><span class="bDot"></span> Map Coming Soon</div>
+                  <div style="font-weight:900;font-size:20px;letter-spacing:.2px;margin-bottom:8px">White Wedding Location</div>
+                  <div style="opacity:.78;max-width:520px;line-height:1.6">
+                    Once confirmed, we’ll pin it here with a live map for guests.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ASO-EBI + RSVP + REGISTRY -->
+    <section class="section" id="asoebi">
+      <div class="container">
+        <div class="headerRow reveal">
+          <div>
+            <h2>Aso-Ebi</h2>
+            <p>Choose your side, fill the form, and you’re set. No back-and-forth stress.</p>
+          </div>
+        </div>
+
+        <div class="tiles">
+          <div class="card pad reveal">
+            <div class="badge"><span class="bDot"></span> Aso-Ebi Forms</div>
+            <div class="divider"></div>
+
+            <p style="margin:0;line-height:1.75;opacity:.86">
+              Please use the correct form based on your affiliation. If you have questions about measurements, delivery, or timelines,
+              reach out via WhatsApp or email below.
+            </p>
+
+            <div class="heroActions" style="margin-top:14px">
+              <a class="btn primary" target="_blank" rel="noopener" href="https://forms.gle/keAZTc7kf1GWefPy8">Bride Side Form</a>
+              <a class="btn" target="_blank" rel="noopener" href="https://forms.gle/dyGHuPvCXvKYWESt8">Groom Side Form</a>
+              <a class="btn" href="#contact">Contact for Help</a>
+            </div>
+
+            <div class="divider"></div>
+            <div class="mini">
+              Tip: Families attending together can submit once (as designed in the form).
+            </div>
+          </div>
+
+          <div class="card pad reveal" id="rsvp">
+            <div class="badge"><span class="bDot"></span> RSVP</div>
+            <div class="divider"></div>
+
+            <p style="margin:0;line-height:1.75;opacity:.86">
+              RSVP section is ready. If you have a Google Form for RSVP, paste the link in the CONFIG block and it will appear here.
+              If not, guests can RSVP by WhatsApp or email for now.
+            </p>
+
+            <div class="heroActions" style="margin-top:14px">
+              <a class="btn primary" id="rsvpBtn" href="#contact">RSVP via WhatsApp</a>
+              <a class="btn" id="rsvpEmailBtn" href="#contact">RSVP via Email</a>
+              <a class="btn" id="rsvpFormBtn" style="display:none" target="_blank" rel="noopener">RSVP Form</a>
+            </div>
+
+            <div class="divider"></div>
+            <div class="mini">
+              EDIT ME: Add your RSVP form link (optional). Otherwise this stays clean and functional.
+            </div>
+          </div>
+        </div>
+
+        <div class="section" style="padding: 18px 0 0;" id="registry">
+          <div class="card pad reveal">
+            <div class="headerRow" style="margin:0 0 12px">
+              <div>
+                <h2 style="margin:0;font-size:28px">Wedding Registry</h2>
+                <p style="margin-top:8px">
+                  Your love, prayers, and presence on our special day mean more to us than words can express. We are truly grateful to share this moment with family and friends who have supported and celebrated us along the way.
+                  For those who wish to honor us with a gift, we have created a registry to help us begin this new chapter together. Thank you for your kindness, generosity, and thoughtfulness.
+                </p>
+              </div>
+            </div>
+
+            <div class="heroActions">
+              <a class="btn primary" target="_blank" rel="noopener" href="https://www.amazon.ca/wedding/guest-view/GY54WDEO4YFY">Open Amazon Registry</a>
+              <a class="btn" href="#contact">Ask a Question</a>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="mini" style="opacity:.86">
+              <b>Cash gift note:</b><br/>
+              Should you prefer to give a monetary gift, we would be sincerely thankful. Your generosity will support our journey as we build our home and future together, and we receive it with gratitude and appreciation.
+            </div>
+
+            <!-- OPTIONAL: Amazon embed (if you later get an embed snippet) -->
+            <!--
+              Paste embed code here if Amazon provides one.
+              Otherwise the button above stays classy and simple.
+            -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="galleryHead reveal">
+          <div>
+            <h2 style="margin:0;font-size: clamp(24px, 3.2vw, 40px);">Gallery</h2>
+            <div style="opacity:.78;line-height:1.6;margin-top:8px">
+              Engagement • Pre-wedding outfits • Proposal moments — with a slideshow + grid toggle.
+            </div>
+          </div>
+
+          <div class="toggle" role="tablist" aria-label="Gallery view toggle">
+            <button id="gridModeBtn" class="active" type="button">Grid</button>
+            <button id="slideshowModeBtn" type="button">Slideshow</button>
+          </div>
+        </div>
+
+        <div class="card pad reveal" style="margin-top:14px">
+          <div class="mini" style="opacity:.86">
+            ✅ EDIT ME: Replace the placeholder gallery items in the CONFIG block with your real image/video URLs.
+            Click any item to view full-screen.
+          </div>
+
+          <div class="galleryGrid" id="galleryGrid"></div>
+
+          <div id="gallerySlideshow" style="display:none;margin-top:14px">
+            <div class="mapWrap" style="min-height: 420px">
+              <div class="slides" id="gallerySlides" style="position:relative;inset:auto;height:420px"></div>
+            </div>
+            <div class="heroActions" style="margin-top:12px;justify-content:center">
+              <button class="btn" type="button" id="prevSlide">Prev</button>
+              <button class="btn primary" type="button" id="playPause">Pause</button>
+              <button class="btn" type="button" id="nextSlide">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN + CLOSING -->
+    <section class="section" id="countdown">
+      <div class="container">
+        <div class="headerRow reveal">
+          <div>
+            <h2>Countdown</h2>
+            <p>Two celebrations, one forever. Live digital countdown clocks for each date.</p>
+          </div>
+        </div>
+
+        <div class="countWrap">
+          <div class="countCard reveal" id="countTraditional">
+            <h3>Traditional Wedding</h3>
+            <div class="when" id="tradWhen">March 7, 2026 — 1:00 PM WAT</div>
+            <div class="digits" id="tradDigits"></div>
+          </div>
+
+          <div class="countCard reveal" id="countWhite">
+            <h3>White Wedding</h3>
+            <div class="when" id="whiteWhen">April — TBD</div>
+            <div class="mini" id="whiteTbdNote" style="opacity:.86;line-height:1.7">
+              Countdown will appear automatically once the White Wedding date/time is confirmed.
+            </div>
+            <div class="digits" id="whiteDigits" style="display:none"></div>
+          </div>
+        </div>
+
+        <div class="section" style="padding: 18px 0 0" id="contact">
+          <div class="card pad reveal closing">
+            <div class="badge"><span class="bDot"></span> Closing Message</div>
+            <div class="divider"></div>
+
+            <p>At the heart of this celebration is love, faith, and gratitude. We are deeply thankful for every prayer, every kind word, and every person who has walked this journey with us. Your presence in our lives has shaped our story in ways we will always cherish.
+As we step into this new chapter together, we do so with joy, commitment, and trust in God’s guidance. Thank you for celebrating with us, for standing with us, and for sharing in the beginning of our forever.
+With love and gratitude,
+Sodienye & Ayoade 🤍</p>
+
+            <div class="divider"></div>
+
+            <div class="contactRow">
+              <a class="btn primary" id="waBtn" target="_blank" rel="noopener">WhatsApp Enquiries</a>
+              <a class="btn" id="emailBtn">Email Us</a>
+              <a class="btn" href="#top">Back to Top</a>
+            </div>
+
+            <div class="mini" style="margin-top:10px;opacity:.86">
+              WhatsApp: <b>+2349074101930</b> • Email: <b>foreverwecleave@gmail.com</b>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Modal for gallery -->
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Media viewer">
+      <div class="modalCard">
+        <div class="modalTop">
+          <div class="modalTitle" id="modalTitle">Preview</div>
+          <button class="xbtn" id="closeModal" aria-label="Close">×</button>
+        </div>
+        <div class="modalBody" id="modalBody"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    /******************************************************************
+     * CONFIG — EDIT ME
+     * Replace placeholder photo/video URLs with your real assets.
+     * You can host images/videos on any reliable host (e.g., Cloudinary,
+     * Google Drive direct links, or your own hosting).
+     ******************************************************************/
+    const CONFIG = {
+      coupleNames: "Sodienye Tobin and Ayoade Fakeye",
+      tagline: "Forever We Cleave",
+
+      // Traditional Wedding: March 7, 2026; 1 pm WAT (8 am EST)
+      // We run countdown using a fixed instant in UTC.
+      // 1:00 PM WAT = 12:00 UTC (WAT is UTC+1)
+      traditional: {
+        label: "Traditional Wedding",
+        display: "March 7, 2026 — 1:00 PM WAT (8:00 AM EST)",
+        isoUtc: "2026-03-07T12:00:00Z"
+      },
+
+      // White Wedding: TBD (when ready, set isoUtc and display)
+      // Example:
+      // isoUtc: "2026-04-18T16:00:00Z"
+      white: {
+        label: "White Wedding",
+        display: "April — TBD",
+        isoUtc: null
+      },
+
+      // HERO SLIDES (Netflix vibe)
+      // type: "image" or "video"
+      heroSlides: [
+        // ✅ Replace these placeholders with real URLs
+        { type: "image", src: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=2000&q=70", alt:"Placeholder 1" },
+        { type: "image", src: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=2000&q=70", alt:"Placeholder 2" },
+        { type: "image", src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=70", alt:"Placeholder 3" }
+        // Example video:
+        // { type:"video", src:"https://yourdomain.com/hero.mp4", alt:"Hero video" }
+      ],
+
+      // RSVP (optional). If you later create a Google Form, paste it here:
+      rsvpFormUrl: null,
+
+      contact: {
+        whatsappNumberE164: "+2349074101930",
+        email: "foreverwecleave@gmail.com"
+      },
+
+      // Gallery items: click to full-screen modal
+      // type: "image" or "video"
+      gallery: [
+        { type:"image", src:"https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=2000&q=70", title:"Engagement — Moment 1" },
+        { type:"image", src:"https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=2000&q=70", title:"Engagement — Moment 2" },
+        { type:"image", src:"https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=70", title:"Pre-wedding — Style" },
+        { type:"image", src:"https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=2000&q=70", title:"Proposal — Golden Hour" },
+        { type:"image", src:"https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=2000&q=70", title:"Proposal — Lanterns" },
+        { type:"image", src:"https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=2000&q=70", title:"Memories — Forever" }
+        // Example video:
+        // { type:"video", src:"https://yourdomain.com/proposal.mp4", title:"Proposal Video" }
+      ]
+    };
+
+    /**********************
+     * Helper: DOM
+     **********************/
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+
+    /**********************
+     * HERO SLIDESHOW
+     **********************/
+    const heroSlidesEl = $("#heroSlides");
+    let heroIndex = 0;
+    let heroTimer = null;
+
+    function buildHeroSlides(){
+      heroSlidesEl.innerHTML = "";
+      CONFIG.heroSlides.forEach((s, i) => {
+        const el = document.createElement("div");
+        el.className = "slide" + (i === 0 ? " active" : "");
+        if(s.type === "video"){
+          const v = document.createElement("video");
+          v.src = s.src;
+          v.autoplay = true;
+          v.muted = true;
+          v.loop = true;
+          v.playsInline = true;
+          v.setAttribute("aria-label", s.alt || `Hero video ${i+1}`);
+          el.appendChild(v);
+        }else{
+          el.style.backgroundImage = `url("${s.src}")`;
+          el.setAttribute("role","img");
+          el.setAttribute("aria-label", s.alt || `Hero image ${i+1}`);
+        }
+        heroSlidesEl.appendChild(el);
+      });
+    }
+
+    function nextHero(){
+      const slides = $$(".slide", heroSlidesEl);
+      if(slides.length <= 1) return;
+      slides[heroIndex].classList.remove("active");
+      heroIndex = (heroIndex + 1) % slides.length;
+      slides[heroIndex].classList.add("active");
+    }
+
+    function startHero(){
+      stopHero();
+      heroTimer = setInterval(nextHero, 5200);
+    }
+    function stopHero(){
+      if(heroTimer) clearInterval(heroTimer);
+      heroTimer = null;
+    }
+
+    /**********************
+     * Gallery: grid + slideshow + modal
+     **********************/
+    const galleryGrid = $("#galleryGrid");
+    const gallerySlideshow = $("#gallerySlideshow");
+    const gallerySlides = $("#gallerySlides");
+    const gridModeBtn = $("#gridModeBtn");
+    const slideshowModeBtn = $("#slideshowModeBtn");
+
+    let gIndex = 0;
+    let gTimer = null;
+    let gPlaying = true;
+
+    function buildGalleryGrid(){
+      galleryGrid.innerHTML = "";
+      CONFIG.gallery.forEach((item, idx) => {
+        const box = document.createElement("div");
+        box.className = "gItem";
+        box.dataset.idx = String(idx);
+
+        const type = document.createElement("div");
+        type.className = "type";
+        type.textContent = item.type === "video" ? "Video" : "Photo";
+        box.appendChild(type);
+
+        if(item.type === "video"){
+          const v = document.createElement("video");
+          v.src = item.src;
+          v.muted = true;
+          v.loop = true;
+          v.playsInline = true;
+          v.autoplay = true;
+          box.appendChild(v);
+        } else {
+          const img = document.createElement("img");
+          img.src = item.src;
+          img.alt = item.title || "Gallery photo";
+          img.loading = "lazy";
+          box.appendChild(img);
+        }
+
+        const cap = document.createElement("div");
+        cap.className = "cap";
+        cap.textContent = item.title || "Moment";
+        box.appendChild(cap);
+
+        box.addEventListener("click", () => openModal(idx));
+        galleryGrid.appendChild(box);
+      });
+    }
+
+    function buildGallerySlideshow(){
+      gallerySlides.innerHTML = "";
+      gallerySlides.style.height = "420px";
+      CONFIG.gallery.forEach((s, i) => {
+        const el = document.createElement("div");
+        el.className = "slide" + (i === 0 ? " active" : "");
+        el.style.position = "absolute";
+        el.style.inset = "0";
+        el.style.borderRadius = "18px";
+        el.style.overflow = "hidden";
+
+        if(s.type === "video"){
+          const v = document.createElement("video");
+          v.src = s.src;
+          v.autoplay = true;
+          v.muted = true;
+          v.loop = true;
+          v.playsInline = true;
+          el.appendChild(v);
+        } else {
+          el.style.backgroundImage = `url("${s.src}")`;
+          el.style.backgroundSize = "cover";
+          el.style.backgroundPosition = "center";
+        }
+        gallerySlides.appendChild(el);
+      });
+    }
+
+    function showGallerySlide(n){
+      const slides = $$(".slide", gallerySlides);
+      if(slides.length === 0) return;
+      slides[gIndex]?.classList.remove("active");
+      gIndex = (n + slides.length) % slides.length;
+      slides[gIndex].classList.add("active");
+    }
+
+    function startGallery(){
+      stopGallery();
+      gTimer = setInterval(() => { if(gPlaying) showGallerySlide(gIndex + 1); }, 5200);
+    }
+    function stopGallery(){
+      if(gTimer) clearInterval(gTimer);
+      gTimer = null;
+    }
+
+    $("#prevSlide").addEventListener("click", () => showGallerySlide(gIndex - 1));
+    $("#nextSlide").addEventListener("click", () => showGallerySlide(gIndex + 1));
+    $("#playPause").addEventListener("click", (e) => {
+      gPlaying = !gPlaying;
+      e.currentTarget.textContent = gPlaying ? "Pause" : "Play";
+    });
+
+    function setGalleryMode(mode){
+      const isGrid = mode === "grid";
+      gridModeBtn.classList.toggle("active", isGrid);
+      slideshowModeBtn.classList.toggle("active", !isGrid);
+      galleryGrid.style.display = isGrid ? "grid" : "none";
+      gallerySlideshow.style.display = isGrid ? "none" : "block";
+    }
+    gridModeBtn.addEventListener("click", () => setGalleryMode("grid"));
+    slideshowModeBtn.addEventListener("click", () => setGalleryMode("slideshow"));
+
+    /**********************
+     * Modal viewer
+     **********************/
+    const modal = $("#modal");
+    const modalBody = $("#modalBody");
+    const modalTitle = $("#modalTitle");
+    const closeModalBtn = $("#closeModal");
+
+    function openModal(idx){
+      const item = CONFIG.gallery[idx];
+      modalTitle.textContent = item.title || "Preview";
+      modalBody.innerHTML = "";
+
+      if(item.type === "video"){
+        const v = document.createElement("video");
+        v.src = item.src;
+        v.controls = true;
+        v.autoplay = true;
+        v.playsInline = true;
+        modalBody.appendChild(v);
+      } else {
+        const img = document.createElement("img");
+        img.src = item.src;
+        img.alt = item.title || "Preview image";
+        modalBody.appendChild(img);
+      }
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden","false");
+    }
+    function closeModal(){
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden","true");
+      modalBody.innerHTML = "";
+    }
+    closeModalBtn.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if(e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if(e.key === "Escape") closeModal(); });
+
+    /**********************
+     * Countdown (digital clock animation)
+     **********************/
+    function makeDigit(label){
+      const d = document.createElement("div");
+      d.className = "digit";
+      d.innerHTML = `<span class="num">00</span><div class="lab">${label}</div>`;
+      return d;
+    }
+
+    function setDigits(container, parts){
+      // parts: {days,hours,mins,secs}
+      const nums = container.querySelectorAll(".num");
+      const values = [parts.days, parts.hours, parts.mins, parts.secs].map(v => String(v).padStart(2,"0"));
+      values.forEach((v, i) => {
+        if(!nums[i]) return;
+        // tiny "tick" effect
+        if(nums[i].textContent !== v){
+          nums[i].animate(
+            [{ transform:"translateY(-2px)", filter:"brightness(1.15)" },{ transform:"translateY(0)", filter:"brightness(1)" }],
+            { duration: 220, easing:"ease-out" }
+          );
+          nums[i].textContent = v;
+        }
+      });
+    }
+
+    function startCountdown(isoUtc, digitsEl){
+      digitsEl.innerHTML = "";
+      const dDays = makeDigit("Days");
+      const dHours = makeDigit("Hours");
+      const dMins = makeDigit("Minutes");
+      const dSecs = makeDigit("Seconds");
+      digitsEl.append(dDays, dHours, dMins, dSecs);
+
+      const tick = () => {
+        const target = new Date(isoUtc).getTime();
+        const now = Date.now();
+        let diff = Math.max(0, target - now);
+
+        const days = Math.floor(diff / (24*3600*1000));
+        diff -= days * (24*3600*1000);
+        const hours = Math.floor(diff / (3600*1000));
+        diff -= hours * (3600*1000);
+        const mins = Math.floor(diff / (60*1000));
+        diff -= mins * (60*1000);
+        const secs = Math.floor(diff / 1000);
+
+        setDigits(digitsEl, {days, hours, mins, secs});
+      };
+
+      tick();
+      return setInterval(tick, 1000);
+    }
+
+    /**********************
+     * Contact buttons
+     **********************/
+    function setupContact(){
+      const wa = CONFIG.contact.whatsappNumberE164.replace(/\s+/g,"");
+      const email = CONFIG.contact.email;
+
+      // WhatsApp message prefill (classy)
+      const msg = encodeURIComponent("Hello Sodienye & Ayoade — I have a question about the wedding (RSVP / Aso-Ebi / details).");
+      const waLink = `https://wa.me/${wa.replace("+","")}?text=${msg}`;
+
+      $("#waBtn").href = waLink;
+      $("#emailBtn").href = `mailto:${email}?subject=${encodeURIComponent("Forever We Cleave — Wedding Enquiry")}&body=${encodeURIComponent("Hello Sodienye & Ayoade,\n\n")}`;
+
+      // RSVP shortcuts
+      $("#rsvpBtn").href = waLink;
+      $("#rsvpEmailBtn").href = `mailto:${email}?subject=${encodeURIComponent("RSVP — Forever We Cleave")}&body=${encodeURIComponent("Hello Sodienye & Ayoade,\n\nI would like to RSVP.\n\nName(s):\nEvent(s) attending (Traditional/White/Both):\nGuests count:\nNotes/dietary needs:\n\nThank you!\n")}`;
+
+      // Optional RSVP form
+      if(CONFIG.rsvpFormUrl){
+        const b = $("#rsvpFormBtn");
+        b.style.display = "inline-flex";
+        b.href = CONFIG.rsvpFormUrl;
+        b.textContent = "RSVP Form";
+      }
+    }
+
+    /**********************
+     * Reveal on scroll
+     **********************/
+    function setupReveal(){
+      const els = $$(".reveal");
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting) e.target.classList.add("on");
+        });
+      }, { threshold: 0.14 });
+      els.forEach(el => io.observe(el));
+    }
+
+    /**********************
+     * Init
+     **********************/
+    buildHeroSlides();
+    startHero();
+
+    buildGalleryGrid();
+    buildGallerySlideshow();
+    startGallery();
+    setGalleryMode("grid");
+
+    setupContact();
+    setupReveal();
+
+    // Countdown init
+    const tradDigits = $("#tradDigits");
+    const whiteDigits = $("#whiteDigits");
+
+    $("#tradWhen").textContent = CONFIG.traditional.display;
+    startCountdown(CONFIG.traditional.isoUtc, tradDigits);
+
+    $("#whiteWhen").textContent = CONFIG.white.display;
+    if(CONFIG.white.isoUtc){
+      $("#whiteTbdNote").style.display = "none";
+      whiteDigits.style.display = "flex";
+      startCountdown(CONFIG.white.isoUtc, whiteDigits);
+    }
+
+    // Pause hero on reduced motion preference
+    if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+      stopHero();
+      stopGallery();
+    }
+  </script>
+</body>
+</html>
